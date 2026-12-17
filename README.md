@@ -1,4 +1,4 @@
-# TP6 — Location de voitures multi-agences (Spring Boot 3 + Angular 18)
+# Location de voitures multi-agences (Spring Boot 3 + Angular 18)
 
 ```
 TP6-LocationVoitures/
